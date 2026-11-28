@@ -1,7 +1,7 @@
 # California Traffic Accidents Analysis (CCRS 2025)
 
 **Team Members**
-- Jonathan Mitchel
+- Jonathan Mitchell
 - Daniel Ortega Rubio
 - Sherlyn Ballestero Cruz
 
